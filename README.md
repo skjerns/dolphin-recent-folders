@@ -32,3 +32,7 @@ It runs from this directory, so keep it. If you move it, run `install.sh` again.
 - It edits `~/.local/share/user-places.xbel`. A copy of the original is saved next to it as
   `user-places.xbel.before-recent-folders`.
 - This relies on KDE internals, so a major KDE update could break it.
+
+## License
+
+[GPL-3.0](LICENSE)
