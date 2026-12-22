@@ -1,0 +1,12 @@
+[Unit]
+Description=Update recent folders in Dolphin's sidebar
+
+[Service]
+Type=oneshot
+# bundle bursts of folder visits into one update
+ExecStartPre=/usr/bin/sleep 30
+ExecStart=/usr/bin/python3 "@DIR@/dolphin_recent_folders.py"
+Nice=10
+
+[Install]
+WantedBy=default.target

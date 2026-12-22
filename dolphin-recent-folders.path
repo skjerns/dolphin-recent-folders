@@ -1,0 +1,8 @@
+[Unit]
+Description=Watch KDE's folder usage statistics for Dolphin's sidebar
+
+[Path]
+PathModified=%h/.local/share/kactivitymanagerd/resources/database-wal
+
+[Install]
+WantedBy=default.target
